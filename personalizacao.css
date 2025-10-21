@@ -1,0 +1,129 @@
+ body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #111;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: url('https://observatoriopantanal.org/wp-content/webp-express/webp-images/uploads/2022/03/Ailton_lara_onca_pintade2-1024x760.jpeg.webp') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+
+    nav {
+      background-color: #222;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    nav a:hover {
+      background-color: #444;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      border-bottom: 2px solid #444;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    .video {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 800px;
+      height: 450px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    #titulo {
+  opacity: 0;
+  transform: translateY(-100px);
+  transition: transform 1s ease-out, opacity 1s ease-out;
+}
+
+#titulo.animado {
+  opacity: 1;
+  transform: translateY(0);
+}
+/*flag{Amazonia-Pantanal}*/
+
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 30px 20px;
+      border-top: 1px solid #444;
+      margin-top: 50px;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .galeria img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+      iframe {
+        height: 250px;
+      }
+    }
+    #subtitulo {
+  opacity: 0;
+  transform: translateY(-100px);
+  transition: transform 1s ease-out 0.3s, opacity 1s ease-out 0.1s; /* delay de 0.3s */
+}
+
+#subtitulo.animado {
+  opacity: 1;
+  transform: translateY(0);
+}
